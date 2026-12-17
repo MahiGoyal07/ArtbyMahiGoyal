@@ -1,0 +1,436 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    color: #fff;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.portfolio {
+    width: 100%;
+    min-height: 100vh;
+    background: #000;
+    font-family: Georgia, "Times New Roman", serif;
+    padding-bottom: 48px;
+}
+
+/* ALL IMAGES */
+.image-slot {
+    position: relative;
+    overflow: hidden;
+    min-width: 0;
+    min-height: 0;
+}
+
+.image-slot img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border: none;
+}
+
+/* Keep full book pages / cards / lettering uncropped */
+.lettering img,
+.card-image img,
+.lumi-labeled-item .image-slot img {
+    object-fit: contain;
+}
+
+/* HEADER */
+.brand {
+    margin: 0;
+    padding: 28px 7% 20px;
+    color: #f00;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    font-size: clamp(28px, 3.1vw, 44px);
+    letter-spacing: 0.055em;
+    text-align: center;
+}
+
+/* INTRODUCTION */
+.intro {
+    width: 84%;
+    margin: 12px auto 56px;
+    display: flex;
+    align-items: center;
+    gap: 5%;
+}
+
+.portrait {
+    flex: 0 0 34%;
+    aspect-ratio: 3 / 4;
+    max-height: 520px;
+    border-radius: 12px;
+}
+
+.intro-copy {
+    flex: 1;
+    padding-top: 4px;
+}
+
+.intro-copy h2 {
+    margin: 0 0 16px;
+    font-size: clamp(24px, 2.6vw, 38px);
+    font-weight: normal;
+    letter-spacing: 0.1em;
+}
+
+.intro-copy p {
+    margin: 0;
+    max-width: 62ch;
+    font-size: clamp(14px, 1.05vw, 16px);
+    line-height: 1.55;
+    text-align: justify;
+}
+
+/* PERSONAL DETAILS */
+.details {
+    width: 76%;
+    margin: 0 auto 56px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 10%;
+    row-gap: 28px;
+    align-items: start;
+}
+
+.details h2 {
+    margin: 0 0 12px;
+    color: #f00;
+    font-size: clamp(22px, 2.3vw, 34px);
+    font-weight: normal;
+    letter-spacing: 0.06em;
+}
+
+.details p {
+    margin: 0 0 8px;
+    font-size: clamp(13px, 0.98vw, 15px);
+    line-height: 1.45;
+}
+
+.education {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.education .currently {
+    margin-top: 10px;
+}
+
+.interests {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: 0;
+}
+
+.languages {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+}
+
+.languages .software-title {
+    margin-top: 24px;
+    margin-bottom: 10px;
+}
+
+.software-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+}
+
+.software-list p {
+    margin-bottom: 6px;
+}
+
+.languages .contact-title {
+    margin-top: 24px;
+    margin-bottom: 8px;
+}
+/* DIVIDER */
+.divider {
+    width: 84%;
+    margin: 0 auto 44px;
+    padding: 18px 24px;
+    background: #250000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: clamp(20px, 2.5vw, 36px);
+    letter-spacing: 0.1em;
+}
+
+/* TYPEFACE PROJECT */
+.typeface {
+    width: 88%;
+    margin: 0 auto 56px;
+}
+
+.typeface h2 {
+    margin: 0 0 28px;
+    text-align: center;
+    font-size: clamp(22px, 2.5vw, 36px);
+    font-weight: normal;
+    letter-spacing: 0.06em;
+}
+
+/* Wrap lettering + description side-by-side cleanly */
+.typeface-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4%;
+}
+
+.lettering {
+    flex: 0 0 42%;
+    max-height: 460px;
+}
+
+.lettering img {
+    position: static;
+    width: 100%;
+    height: auto;
+    max-height: 460px;
+    object-fit: contain;
+}
+
+.type-description {
+    flex: 1;
+    background: #a40000;
+    padding: 32px 36px;
+    font-size: clamp(14px, 1.05vw, 16px);
+    line-height: 1.55;
+    text-align: justify;
+}
+
+/* TYPEFACE PROJECT */
+.typeface {
+    width: 88%;
+    margin: 0 auto 60px;
+}
+
+.typeface h2 {
+    margin: 0 0 28px;
+    text-align: center;
+    font-size: clamp(22px, 2.5vw, 36px);
+    font-weight: normal;
+    letter-spacing: 0.06em;
+}
+
+.typeface-content,
+.typeface {
+    display: block;
+}
+
+.lettering {
+    float: left;
+    width: 44%;
+    aspect-ratio: 4 / 3;
+    margin-right: 4%;
+    margin-bottom: 16px;
+}
+
+.type-description {
+    background: #a40000;
+    padding: 28px;
+    font-size: clamp(14px, 1.05vw, 16px);
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.typeface::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* TYPOGRAPHY CARDS */
+.cards {
+    width: 100%;
+    background: #a20d0d;
+    padding: 44px 5%;
+    margin-bottom: 56px;
+}
+
+.cards h2 {
+    margin: 0 0 32px;
+    text-align: center;
+    font-size: clamp(22px, 2.35vw, 34px);
+    line-height: 1.15;
+    font-weight: normal;
+    letter-spacing: 0.06em;
+}
+
+.cards-row,
+.cards {
+    position: relative;
+}
+
+.card-image {
+    display: inline-block;
+    vertical-align: middle;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 28px;
+}
+
+.card-one {
+    width: 31%;
+    margin-right: 3%;
+}
+
+.card-two {
+    width: 28%;
+    margin-right: 3%;
+}
+
+.card-three {
+    width: 31%;
+}
+
+.cards > p {
+    clear: both;
+    width: 100%;
+    margin: 0;
+    padding: 24px 28px;
+    background: #000;
+    font-size: clamp(14px, 1.05vw, 16px);
+    line-height: 1.48;
+    text-align: justify;
+}
+
+/* LUMI PROJECT */
+.lumi {
+    width: 100%;
+    background: #000;
+    padding: 36px 4% 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.lumi h2 {
+    margin: 0;
+    text-align: center;
+    font-size: clamp(22px, 2.5vw, 36px);
+    line-height: 1.15;
+    font-weight: normal;
+    letter-spacing: 0.04em;
+}
+
+.lumi-label {
+    display: block;
+    text-align: center;
+    font-size: 11px;
+    color: #fff;
+    margin-bottom: 6px;
+    letter-spacing: 0.03em;
+}
+
+.lumi-labeled-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.lumi-labeled-item .image-slot {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+}
+
+.lumi-top-row {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr 1fr 1.6fr;
+    gap: 20px;
+    align-items: end;
+}
+
+.lumi-mockup-left .image-slot,
+.lumi-mockup-right .image-slot {
+    aspect-ratio: 4 / 3;
+}
+
+.lumi-cover .lumi-label,
+.lumi-back .lumi-label {
+    font-size: 14px;
+}
+
+.lumi-mid-row {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 28px;
+    align-items: center;
+}
+
+.lumi-mid-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.lumi-description {
+    background: #a40000;
+    padding: 24px;
+    font-size: clamp(14px, 1.05vw, 16px);
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.lumi-bottom-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 20px 14px;
+}
+
+/* PHOTOGRAPHY — MATCHING FIGMA FRAME */
+.photography {
+    width: 100%;
+    background: #8b0909;
+    padding: 44px 8% 110px;
+}
+
+.photography h2 {
+    margin: 0 0 48px;
+    text-align: center;
+    color: #fff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(24px, 2.4vw, 36px);
+    font-weight: normal;
+    letter-spacing: 0.05em;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 28px;
+    row-gap: 32px;
+    align-items: center;
+}
+
+.photo-grid .image-slot {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    max-height: 440px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.photo-grid .image-slot img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
